@@ -3,10 +3,9 @@
 La présente politique de confidentialité s’applique aux utilisateurs des appareils
 Android.
 
-En naviguant sur l’application "Avertisseur de batterie faible", vous ...
+En utilisant l’application "Avertisseur de batterie faible", vous définissez des alertes de batterie faible pour prévenir vos contacts que votre téléphone est sur le point de s'éteindre.
 
-## Données collectées
-
+L'application nécessite par conséquent un certain nombre d'autorisations, notamment l'envoi de SMS ainsi que l'accès à vos contacts.
 
 ## Accès aux contacts
 
